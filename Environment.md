@@ -9,5 +9,5 @@ http://docs.stormpath.com/java/spring-boot-web/login.html <br>
 **Stormpath Java Documentation** : http://docs.stormpath.com/java/spring-boot-web/login.html <br>
 **Storpath Documentation** : https://docs.stormpath.com/guides/token-management/
 **Google Analytics** : https://www.google.com/analytics/web/?hl=pl&pli=1#report/defaultid/a71037441w108395357p112947365/
-
+**XML/HTML Validator** : http://www.w3schools.com/xml/xml_validator.asp
 
