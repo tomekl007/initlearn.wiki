@@ -3,7 +3,7 @@ check if user is logged in: https://initlearn.herokuapp.com/isLoggedIn <br>
 <br>
 **Send request to post new data for user :** 
 <br>
-POST
+**POST**
 https://initlearn.herokuapp.com/users/tomekl007@gmail.com/hourRate <br>
 with body :
 > 
@@ -12,9 +12,9 @@ with body :
 }
 <br> content-type : "application/json"
 
-br
+<br>
 for links : 
-POST
+**POST **
 https://initlearn.herokuapp.com/users/tomekl007@gmail.com/links
 with body : 
 > {links : ["a","b"] }
