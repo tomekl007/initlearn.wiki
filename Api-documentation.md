@@ -18,3 +18,5 @@ for links :
 https://initlearn.herokuapp.com/users/tomekl007@gmail.com/links <br>
 with body : 
 > {links : ["a","b"] }
+<br>
+for other properties link : screenhero, hourRate, skills, .... same pattern : **POST** with content type and body
