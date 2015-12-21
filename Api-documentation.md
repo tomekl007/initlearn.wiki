@@ -14,7 +14,7 @@ with body :
 
 <br>
 for links : 
-**POST**
-https://initlearn.herokuapp.com/users/tomekl007@gmail.com/links
+**POST** 
+https://initlearn.herokuapp.com/users/tomekl007@gmail.com/links <br>
 with body : 
 > {links : ["a","b"] }
