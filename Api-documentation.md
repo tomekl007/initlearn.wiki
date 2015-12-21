@@ -1,7 +1,8 @@
 check if user is logged in: https://initlearn.herokuapp.com/isLoggedIn <br>
 
 <br>
-**Send request to post new data for user : ** <br>
+**Send request to post new data for user :** 
+<br>
 https://initlearn.herokuapp.com/users/tomekl007@gmail.com/hourRate <br>
 with body :
 > 
