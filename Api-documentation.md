@@ -30,7 +30,7 @@ for other properties link : screenhero, hourRate, skills, .... same pattern : **
 POST : https://initlearn.herokuapp.com/users/kasia@gmail.com/teacher/data <br>
 >
 {
-     "hourRate": 55,
+     "hourRate": 55, <br>
      "screenHero" : "kasiaP_hero",
      "linkedIn" : "kasia.linkedin.pl",
      "skills" : ["dancing", "teaching"],
