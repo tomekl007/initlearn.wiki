@@ -39,3 +39,8 @@ POST : https://initlearn.herokuapp.com/users/kasia@gmail.com/teacher/data <br>
      "img" : "http://www.debrarobsonldn.co.uk/siteimages/large/model-treatment.jpg" <br>
 }
 
+<br>
+Add user to teacher group : <br>
+**POST** : https://initlearn.herokuapp.com/users/email@gmail.com/teachers <br>
+will add user with email@gmail.com to group teachers
+
