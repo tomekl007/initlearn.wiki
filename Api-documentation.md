@@ -31,11 +31,11 @@ POST : https://initlearn.herokuapp.com/users/kasia@gmail.com/teacher/data <br>
 >
 {
      "hourRate": 55, <br>
-     "screenHero" : "kasiaP_hero",
-     "linkedIn" : "kasia.linkedin.pl",
-     "skills" : ["dancing", "teaching"],
-     "links" : ["https://github.com/tomekl007/initlearn/wiki/Api-documentation"],
-     "bio" : "rookie programmer",
-     "img" : "http://www.debrarobsonldn.co.uk/siteimages/large/model-treatment.jpg"
+     "screenHero" : "kasiaP_hero", <br>
+     "linkedIn" : "kasia.linkedin.pl", <br>
+     "skills" : ["dancing", "teaching"], <br>
+     "links" : ["https://github.com/tomekl007/initlearn/wiki/Api-documentation"], <br>
+     "bio" : "rookie programmer", <br>
+     "img" : "http://www.debrarobsonldn.co.uk/siteimages/large/model-treatment.jpg" <br>
 }
 
