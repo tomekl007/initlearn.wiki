@@ -24,3 +24,18 @@ links : ["a","b"]
 
 <br>
 for other properties link : screenhero, hourRate, skills, .... same pattern : **POST** with content type and body
+
+<br>
+**To bulk update a teacher** : <br>
+POST : https://initlearn.herokuapp.com/users/kasia@gmail.com/teacher/data <br>
+>
+{
+     "hourRate": 55,
+     "screenHero" : "kasiaP_hero",
+     "linkedIn" : "kasia.linkedin.pl",
+     "skills" : ["dancing", "teaching"],
+     "links" : ["https://github.com/tomekl007/initlearn/wiki/Api-documentation"],
+     "bio" : "rookie programmer",
+     "img" : "http://www.debrarobsonldn.co.uk/siteimages/large/model-treatment.jpg"
+}
+
