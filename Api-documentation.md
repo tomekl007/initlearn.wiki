@@ -47,3 +47,7 @@ will add user with email@gmail.com to group teachers
 <br>
 Search users by skill : <br>
 **GET** https://initlearn.herokuapp.com/users/search?skill=java
+
+<br>
+**Pagination** by page and size : <br>
+
