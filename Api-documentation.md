@@ -51,3 +51,13 @@ Search users by skill : <br>
 <br>
 **Pagination** by page and size : <br>
 
+
+**CREATE NEW ACCOUNT** :  <br>
+**POST** : https://initlearn.herokuapp.com/registerAccount <br>
+>
+{
+ "email" : "ale-to-jest-dobre@gmail.com",
+ "password" : "1qaz@W89,
+ "givenName" : "ALE TO JEST",
+ "surname" : "DOBRE"
+}
