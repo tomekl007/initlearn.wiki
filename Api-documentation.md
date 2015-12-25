@@ -53,11 +53,11 @@ Search users by skill : <br>
 
 
 **CREATE NEW ACCOUNT** :  <br>
-**POST** : https://initlearn.herokuapp.com/registerAccount <br>
+**POST** : https://initlearn.herokuapp.com/registerAccount <br>, json
 >
 {
- "email" : "ale-to-jest-dobre@gmail.com",
- "password" : "1qaz@W89,
- "givenName" : "ALE TO JEST",
- "surname" : "DOBRE"
+ "email" : "ale-to-jest-dobre@gmail.com", <br>
+ "password" : "1qaz@W89, <br>
+ "givenName" : "ALE TO JEST", <br>
+ "surname" : "DOBRE" <br>
 }
