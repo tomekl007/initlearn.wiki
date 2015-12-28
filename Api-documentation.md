@@ -82,3 +82,13 @@ substitute {email:.+} with email of user that you want change data for : <br>
 **To add user to teachers group:** <Br>
 POST: https://initlearn.herokuapp.com/users/{email}/teachers <br>
 {email} - substitute with email of user that you want to add to teachers group <br>
+
+<Br>
+**To add skills to user : ** <br>
+https://initlearn.herokuapp.com/users/tomekl007@gmail.com/skills <br>
+>
+{ <Br>
+     "skills" : ["JaVa", "sCala", "Spring"] <br>
+} <Br>
+
+<br>
