@@ -100,3 +100,36 @@ POST : https://initlearn.herokuapp.com/users/test2@poczta.pl/img <Br>
 { <br>
      "link" : "http://www.sparklepix.com/wp-content/uploads/2013/06/Model-hair-styles-16.jpg" <br>
 } <br>
+
+
+<br>
+**bio**
+https://initlearn.herokuapp.com/users/gocha@poczta.pl/bio <br>
+> 
+{ <br>
+  "bio": "lovely programmer" <Br>
+} <Br>
+
+<Br>
+**links:** <Br>
+https://initlearn.herokuapp.com/users/gocha@poczta.pl/links <Br>
+>
+{ <br>
+  "links": ["http://www.livescore.com/", "http://stackoverflow.com/questions/9114503/json-for-list-of-int"] <br>
+} <br>
+
+**Screnhero:**
+https://initlearn.herokuapp.com/users/gocha@poczta.pl/screenhero <Br>
+>
+{ <br>
+  "nick" : "gosia2" <br>
+} <br>
+
+<br>
+**hour rate** <br>
+https://initlearn.herokuapp.com/users/tomekl007@gmail.com/hourRate <Br>
+>
+{ <br>
+  "hourRate" : 4 <Br>
+} <br>
+
