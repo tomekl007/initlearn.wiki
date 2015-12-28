@@ -61,3 +61,17 @@ Search users by skill : <br>
  "givenName" : "ALE TO JEST", <br>
  "surname" : "DOBRE" <br>
 }
+
+<br>
+**To update user account with data** :  <br>
+**POST** : users/{email:.+}/teacher/data <br>
+>
+{
+     "hourRate": 55, <Br>
+     "screenHero" : "kasiaP_hero", <br>
+     "linkedIn" : "kasia.linkedin.pl", <br>
+     "skills" : ["dancing", "teaching"], <br>
+     "links" : ["https://github.com/tomekl007/initlearn/wiki/Api-documentation"], <br>
+     "bio" : "rookie programmer", <br>
+     "img" : "http://www.debrarobsonldn.co.uk/siteimages/large/model-treatment.jpg" <br>
+}
