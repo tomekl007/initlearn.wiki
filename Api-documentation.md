@@ -66,7 +66,7 @@ Search users by skill : <br>
 **To update user account with data** :  <br>
 **POST** : users/{email:.+}/teacher/data <br>
 >
-{
+{ <br>
      "hourRate": 55, <Br>
      "screenHero" : "kasiaP_hero", <br>
      "linkedIn" : "kasia.linkedin.pl", <br>
