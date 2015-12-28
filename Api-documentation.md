@@ -92,3 +92,11 @@ https://initlearn.herokuapp.com/users/tomekl007@gmail.com/skills <br>
 } <Br>
 
 <br>
+
+<br>
+** add img** <Br>
+POST : https://initlearn.herokuapp.com/users/test2@poczta.pl/img <Br>
+>
+{ <br>
+     "link" : "http://www.sparklepix.com/wp-content/uploads/2013/06/Model-hair-styles-16.jpg" <br>
+} <br>
