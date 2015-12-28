@@ -65,6 +65,7 @@ Search users by skill : <br>
 <br>
 **To update user account with data** :  <br>
 **POST** : users/{email:.+}/teacher/data <br>
+substitute {email:.+} with email of user that you want change data for : <br>
 >
 { <br>
      "hourRate": 55, <Br>
