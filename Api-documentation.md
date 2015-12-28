@@ -106,7 +106,7 @@ POST : https://initlearn.herokuapp.com/users/test2@poczta.pl/img <Br>
 
 
 <br>
-**bio**
+**bio** <br>
 POST, application/json <br>
 https://initlearn.herokuapp.com/users/gocha@poczta.pl/bio <br>
 > 
@@ -123,7 +123,7 @@ https://initlearn.herokuapp.com/users/gocha@poczta.pl/links <Br>
   "links": ["http://www.livescore.com/", "http://stackoverflow.com/questions/9114503/json-for-list-of-int"] <br>
 } <br>
 
-**Screnhero:**
+**Screnhero:** <br>
 POST, application/json <br>
 https://initlearn.herokuapp.com/users/gocha@poczta.pl/screenhero <Br>
 >
