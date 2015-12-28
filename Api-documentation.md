@@ -64,7 +64,7 @@ Search users by skill : <br>
 
 <br>
 **To update user account with data** :  <br>
-**POST** : users/{email:.+}/teacher/data <br>
+**POST** : users/{email:.+}/teacher/data <br> 
 substitute {email:.+} with email of user that you want change data for : <br>
 >
 { <br>
@@ -80,11 +80,13 @@ substitute {email:.+} with email of user that you want change data for : <br>
 <Br>
 <br>
 **To add user to teachers group:** <Br>
+POST, application/json <br>
 POST: https://initlearn.herokuapp.com/users/{email}/teachers <br>
 {email} - substitute with email of user that you want to add to teachers group <br>
 
 <Br>
 **To add skills to user :** <br>
+POST, application/json <br>
 https://initlearn.herokuapp.com/users/tomekl007@gmail.com/skills <br>
 >
 { <Br>
@@ -95,6 +97,7 @@ https://initlearn.herokuapp.com/users/tomekl007@gmail.com/skills <br>
 
 <br>
 **add img** <Br>
+POST, application/json <br>
 POST : https://initlearn.herokuapp.com/users/test2@poczta.pl/img <Br>
 >
 { <br>
@@ -104,6 +107,7 @@ POST : https://initlearn.herokuapp.com/users/test2@poczta.pl/img <Br>
 
 <br>
 **bio**
+POST, application/json <br>
 https://initlearn.herokuapp.com/users/gocha@poczta.pl/bio <br>
 > 
 { <br>
@@ -112,6 +116,7 @@ https://initlearn.herokuapp.com/users/gocha@poczta.pl/bio <br>
 
 <Br>
 **links:** <Br>
+POST, application/json <br>
 https://initlearn.herokuapp.com/users/gocha@poczta.pl/links <Br>
 >
 { <br>
@@ -119,6 +124,7 @@ https://initlearn.herokuapp.com/users/gocha@poczta.pl/links <Br>
 } <br>
 
 **Screnhero:**
+POST, application/json <br>
 https://initlearn.herokuapp.com/users/gocha@poczta.pl/screenhero <Br>
 >
 { <br>
@@ -127,9 +133,11 @@ https://initlearn.herokuapp.com/users/gocha@poczta.pl/screenhero <Br>
 
 <br>
 **hour rate** <br>
+POST, application/json <br>
 https://initlearn.herokuapp.com/users/tomekl007@gmail.com/hourRate <Br>
 >
 { <br>
   "hourRate" : 4 <Br>
 } <br>
+
 
