@@ -94,7 +94,7 @@ https://initlearn.herokuapp.com/users/tomekl007@gmail.com/skills <br>
 <br>
 
 <br>
-** add img** <Br>
+**add img** <Br>
 POST : https://initlearn.herokuapp.com/users/test2@poczta.pl/img <Br>
 >
 { <br>
