@@ -151,5 +151,8 @@ POST /msg with body : <br>
 } <br>
 
 <br>
-To retrieve all messages for currently logged in user <br>
-GET to /msg endpoint <br>
+**To retrieve all messages for currently logged in user, in conversation with other user** <br>
+GET to /msg/{email} endpoint <br>
+for example: <br>
+https://initlearn.herokuapp.com/msg/tomekl007@gmail.com <br>
+will return all messages with tomekl007@gmail.com for currently logged in user
