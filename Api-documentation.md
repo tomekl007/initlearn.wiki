@@ -140,4 +140,13 @@ https://initlearn.herokuapp.com/users/tomekl007@gmail.com/hourRate <Br>
   "hourRate" : 4 <Br>
 } <br>
 
+------------------------------------------------------------------------------------------------------------------------ <br>
+**Messages** : <br>
+Send message to user with email@post.com <br>
+POST /msg with body : <br>
+>
+{ <Br>
+  "text":"this is message ! ", <Br>
+  "emailTo":"email@post.com" <br>
+} <br>
 
