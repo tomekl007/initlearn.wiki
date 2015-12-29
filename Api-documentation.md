@@ -150,3 +150,6 @@ POST /msg with body : <br>
   "emailTo":"email@post.com" <br>
 } <br>
 
+<br>
+To retrieve all messages for currently logged in user <br>
+GET to /msg endpoint <br>
